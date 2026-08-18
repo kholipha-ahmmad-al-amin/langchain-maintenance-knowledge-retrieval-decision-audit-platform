@@ -1,0 +1,6 @@
+[
+  {"id":"PROC-101","title":"Hydraulic leak isolation","tags":["hydraulic","leak","isolation"],"body":"Stop the asset, isolate pressure, verify zero energy, capture the seal condition, and escalate any uncontrolled leak to the maintenance manager.","approved_by":"Safety Engineering"},
+  {"id":"PROC-214","title":"Bearing temperature response","tags":["bearing","temperature","vibration"],"body":"If temperature exceeds the operating threshold, collect vibration evidence, reduce load where safe, and schedule inspection before restart approval.","approved_by":"Reliability Engineering"},
+  {"id":"PROC-330","title":"Electrical cabinet access","tags":["electrical","cabinet","lockout"],"body":"Apply lockout and tagout, confirm de-energization, and only permit qualified personnel to open the cabinet.","approved_by":"Electrical Safety"}
+]
+
