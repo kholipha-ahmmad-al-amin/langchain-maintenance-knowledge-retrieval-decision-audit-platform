@@ -4,4 +4,4 @@
 - [x] Add success, validation, authorization, missing evidence, and source-grounding tests.
 - [x] Add SQL schema, CI, optional model integration contract, and required README documentation.
 - [x] Verify final quality controls and structured decision output.
-- [ ] Verify public repository visibility, default branch, and portfolio ledger entry.
+- [x] Verify public repository visibility, default branch, and portfolio ledger entry.
